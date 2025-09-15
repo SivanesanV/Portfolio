@@ -1,0 +1,198 @@
+.skill-head {
+    text-align: center;
+    font-weight: 600;
+    font-size: 35px;
+
+}
+
+.skill-head span {
+    color: #0ef;
+}
+
+.skills-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin: 50px auto;
+    max-width: 1200px;
+    color: #ededed;
+    padding: 50px;
+}
+
+#skills,
+#professional-skills {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    padding: 40px 20px;
+}
+
+.heading1 {
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+/* Technical Skills */
+.technical-bars .bar {
+    margin: 25px 0;
+    font-size: 20px;
+}
+
+.technical-bars .info span {
+    font-size: 18px;
+    font-weight: 500;
+    opacity: 0;
+    animation: showText 0.5s 0.5s linear forwards;
+}
+
+.progress-line {
+    position: relative;
+    border-radius: 10px;
+    width: 100%;
+    height: 8px;
+    background: #111;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: animate 1s forwards;
+}
+
+.progress-line span {
+    position: absolute;
+    height: 100%;
+    background: cyan;
+    border-radius: 10px;
+    left: 0;
+    top: 0;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: animate 1s 0.5s forwards;
+}
+
+.progress-line span::after {
+    content: attr(data-percent);
+    position: absolute;
+    top: -25px;
+    right: 0;
+    font-size: 14px;
+    background: #0e0e0e;
+    padding: 2px 6px;
+    border-radius: 3px;
+    opacity: 0;
+    animation: showText 0.5s 1s linear forwards;
+}
+
+/* Radial Bars */
+.radial-bars {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.radial-bar {
+    width: 180px;
+    height: 170px;
+    margin: 20px;
+    position: relative;
+    text-align: center;
+}
+
+.radial-bar svg {
+    transform: rotate(-90deg);
+    width: 160px;
+    height: 160px;
+}
+
+.progress-bar {
+    stroke-width: 10;
+    stroke: #222;
+    fill: none;
+    stroke-dasharray: 502;
+    stroke-dashoffset: 502;
+}
+
+.path {
+    stroke-width: 10;
+    stroke: cyan;
+    fill: none;
+    stroke-dasharray: 502;
+    stroke-dashoffset: 502;
+    stroke-linecap: round;
+}
+
+.path-1 {
+    animation: animate-path1 2s forwards;
+}
+
+.path-2 {
+    animation: animate-path2 2s forwards;
+}
+
+.path-3 {
+    animation: animate-path3 2s forwards;
+}
+
+.path-4 {
+    animation: animate-path4 2s forwards;
+}
+
+/* Animations */
+@keyframes animate {
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+@keyframes showText {
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes animate-path1 {
+    100% {
+        stroke-dashoffset: 50;
+    }
+}
+
+@keyframes animate-path2 {
+    100% {
+        stroke-dashoffset: 200;
+    }
+}
+
+@keyframes animate-path3 {
+    100% {
+        stroke-dashoffset: 175;
+    }
+}
+
+@keyframes animate-path4 {
+    100% {
+        stroke-dashoffset: 100;
+    }
+}
+
+.percentage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 18px;
+    font-weight: bold;
+    opacity: 0;
+    animation: showText 1s 1s forwards;
+}
+
+.text {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0;
+    animation: showText 1s 1s forwards;
+}

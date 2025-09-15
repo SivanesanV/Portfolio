@@ -1,0 +1,102 @@
+.header {
+    background: #051129;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    top: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    width: 100%;
+}
+
+.nav-left a {
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 600;
+  }
+  .nav-right{
+    margin-top: 10px;
+  }
+
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 17px;
+    transition: all 0.5s;
+ }
+
+.nav-right a:hover {
+    color: aqua;
+}
+
+.navbar-over {
+    display: none;
+}
+
+.menu {
+    font-size: 40px;
+    position: relative;
+    right: -20px;
+    top: 0;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+.nav-over {
+    height: auto;
+    width: 150px;
+    background: #23243f;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    border-radius: 10px;
+    right: 30px;
+    margin-top: 40px;
+    transition: all 0.5s ease;
+    animation: slideBottom 1s ease forwards;
+    opacity: 0;
+}
+
+.nav-over a {
+    text-decoration: none;
+    color: white;
+    padding: 18px;
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.nav-over a:hover {
+    color: aqua;
+}
+
+/* Media Query */
+@media (max-width:700px) {
+    .navbar-over {
+        display: flex;
+    }
+
+    .nav-right {
+        display: none;
+    }
+}
+
+/* Animation */
+ 
+@keyframes slideBottom {
+    0% {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+ 
