@@ -1,9 +1,10 @@
 import './Content.css'
 import image1 from '../assets/image.png'
+ 
 import { useEffect } from 'react'
 const Content = () => {
   useEffect(() => {
-    var typed = new Typed(".text", {
+    const typed = new Typed(".text", {
       strings: ["A Front-End Developer...", "A MERN Learner...", "A Problem Solver..."],
       typeSpeed: 150,
       backSpeed: 150,
@@ -28,7 +29,7 @@ const Content = () => {
         <div className="content-icon">
           <a href="https://www.linkedin.com/in/sivanesh7/"><i className='bx bxl-linkedin'></i></a>
           <a href="https://www.instagram.com/siva___sivanesh/"><i className='bx bxl-instagram'></i> </a>
-          <a href="#"><i className='bx bxl-whatsapp'></i> </a>
+          <a href="https://wa.me/8098540641"><i className='bx bxl-whatsapp'></i></a>
           <a href="https://github.com/SivanesanV"><i className='bx bxl-github'></i> </a>
         </div>
         <a href="" className='btn-box'>More About Me</a>

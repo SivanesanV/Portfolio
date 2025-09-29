@@ -82,12 +82,12 @@
     border-radius: 10px;
     background-color: #1ef;
     cursor: pointer;
-    box-shadow: 0 0 25px #1ef;
+    /* box-shadow: 0 0 25px #1ef; */
 
 }
 
 .btn-box:hover {
-    box-shadow: 0 0 25px #1ef, 0 0 50px cyan, 0 0 75px #1ef, 0 0 90px #1ef;
+    box-shadow: 0 0 25px #1ef, 0 0 75px #1ef;
     color: #081b29;
     ;
 

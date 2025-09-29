@@ -35,7 +35,7 @@
 .btn-box{
     width: 100%;
    }
-@media (max-width:700px){
+@media (max-width:900px){
     .about-img img{
         width: 130px;
         justify-content: center;
@@ -43,4 +43,14 @@
         margin-right: 50px;
         margin-top: 150px;
     }
+}
+@media (max-width:500px){
+        .about-img img{
+            display: none;
+        }
+        .about-info{
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
 }

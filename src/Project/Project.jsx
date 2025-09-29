@@ -2,6 +2,7 @@ import './Project.css'
 import image2 from '../assets/image1.webp'
 import image3 from '../assets/pic.webp'
 import image4 from '../assets/pic2.webp'
+import weather from '../assets/weather.webp'
 const Project = () => {
     return (
         <div className='dummy'>
@@ -9,10 +10,10 @@ const Project = () => {
             <div className='project' id='project'>
 
                 <div className="row">
-                    <img src={image2} alt="" />
+                    <img src={weather} alt="" />
                     <div className="layers">
-                        <h5>Front-End development</h5>
-                        <p></p>
+                        <h5>Weather App (React.js, OpenWeatherMap API)</h5>
+                        <p>Built a responsive weather app using React.js that fetches real-time data from OpenWeatherMap API. Displays temperature, humidity, wind speed, and dynamic weather icons with error handling and search functionality.</p>
                     </div>
                     {/* <a href="#"><i className="bx bx-link-external" ></i></a> */}
                 </div>
@@ -29,7 +30,7 @@ const Project = () => {
                 <div className="row">
                     <img src={image4} alt="" />
                     <div className="layers">
-                        <h5>Tomato – Online Food Delivery Platform</h5>
+                        <h5>Tomato - Online Food Delivery Platform</h5>
                         <p>The Tomato Food Delivery App is a MERN-based food ordering platform inspired by popular services like Zomato and Swiggy.
                             It enables users to explore restaurants, view menus, add food items to a cart, and place orders, while admins can add and manage restaurants and dishes.
                             This project highlights e-commerce workflows, authentication, and state management in React.</p>

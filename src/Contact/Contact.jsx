@@ -30,7 +30,7 @@ const Contact = () => {
         alert("Message send")
         setValue({ name: "", email: "", sub: "", message: "" });
       },
-         
+
       );
   };
   return (
@@ -39,13 +39,13 @@ const Contact = () => {
         <h1>contact <span>Me</span></h1>
         <h5>Let's Work Together</h5>
         <p>I'm always open to discussing new projects, opportunities, or collaborations.
-Feel free to reach out if you have a question, a project idea, or just want to say hello!</p>
+          Feel free to reach out if you have a question, a project idea, or just want to say hello!</p>
         <div className="contact-list">
           <li> <i className='bx bxs-send '></i>sivanesanv77@gmail.com</li>
           <li> <i className='bx bxs-phone'></i>+91-8098540641</li>
         </div>
         <div className="contact-icon">
-          <a href="#"><i className='bx bxl-whatsapp'></i></a>
+          <a href="https://wa.me/8098540641"><i className='bx bxl-whatsapp'></i></a>
           <a href="https://github.com/SivanesanV"><i className='bx bxl-github'></i></a>
           <a href="https://www.instagram.com/siva___sivanesh/"><i className='bx bxl-instagram'></i></a>
           <a href="https://www.linkedin.com/in/sivanesh7/"><i className='bx bxl-linkedin'></i></a>
